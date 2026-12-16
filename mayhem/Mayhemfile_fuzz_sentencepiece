@@ -1,0 +1,9 @@
+project: savantenvs/android-keyboard
+target: fuzz_sentencepiece
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_sentencepiece/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_sentencepiece
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,9 @@
+project: savantenvs/android-keyboard
+target: fuzz_gguf_meta
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_gguf_meta/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_gguf_meta
+    libfuzzer: true
+    timeout: 10
